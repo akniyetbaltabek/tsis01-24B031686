@@ -99,3 +99,26 @@ To repeat the focused checks with Python and Playwright installed, run `py tests
 ## Remaining evidence
 
 Record the student translation review, regression checks after any further changes, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.
+
+## Hosted website verification
+
+On 6 December 2026 the student deployed the
+portfolio to InfinityFree and manually tested
+the public HTTPS website using Chrome on Windows.
+
+Ten additional test records (T-134 to T-143)
+document the upload, public availability,
+desktop and mobile language views, navigation
+and secure connection.
+
+All ten recorded checks passed within their
+documented scope. Mobile testing used Chrome
+DevTools at 375 x 812 CSS pixels.
+
+Screenshots 09-16 provide deployment evidence.
+Additional details are recorded in 06_deployment.md.
+
+These results are separate from the 123 local
+automated regression checks. Independent user
+testing and final translation review require
+separate confirmation.
