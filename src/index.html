@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="title">Akniyet Baltabek | Information Systems at KBTU</title>
+    <meta
+      name="description"
+      content="My coursework at KBTU, my contributions to Smart Campus and Opto-market, and my plans to become a software engineer."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./content.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="bar">
+        <a class="brand" href="#intro"
+          ><b>AB</b><span data-i18n="brand">Personal portfolio</span></a
+        >
+        <button id="menu" data-testid="menu" aria-controls="index" aria-expanded="false" hidden>
+          <span data-i18n="menu">Menu</span>
+        </button>
+        <div class="languages" role="group" aria-label="Language" data-label="language">
+          <button
+            data-testid="lang-kk"
+            data-label="kk"
+            aria-label="Kazakh (unavailable)"
+            aria-pressed="false"
+            disabled
+          >
+            KK
+          </button>
+          <button
+            data-testid="lang-ru"
+            data-label="ru"
+            aria-label="Russian (unavailable)"
+            aria-pressed="false"
+            disabled
+          >
+            RU
+          </button>
+          <button data-testid="lang-en" data-label="en" aria-label="English" aria-pressed="true">
+            EN
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="layout">
+      <nav id="index" aria-label="Section index" data-label="index">
+        <p data-i18n="index" class="label">Section index</p>
+        <ol>
+          <li>
+            <a href="#intro"
+              ><span aria-hidden="true">01</span><span data-i18n="intro">Introduction</span></a
+            >
+          </li>
+          <li>
+            <a href="#education"
+              ><span aria-hidden="true">02</span><span data-i18n="education">Education</span></a
+            >
+          </li>
+          <li>
+            <a href="#subjects"
+              ><span aria-hidden="true">03</span><span data-i18n="subjects">Subjects</span></a
+            >
+          </li>
+          <li>
+            <a href="#activities"
+              ><span aria-hidden="true">04</span><span data-i18n="activities">Activities</span></a
+            >
+          </li>
+          <li>
+            <a href="#projects"
+              ><span aria-hidden="true">05</span><span data-i18n="projects">Projects</span></a
+            >
+          </li>
+          <li>
+            <a href="#plans"
+              ><span aria-hidden="true">06</span><span data-i18n="plans">Plans</span></a
+            >
+          </li>
+          <li>
+            <a href="#contact"
+              ><span aria-hidden="true">07</span><span data-i18n="contact">Contact</span></a
+            >
+          </li>
+          <li>
+            <a href="#privacy"
+              ><span aria-hidden="true">08</span><span data-i18n="privacy">Privacy</span></a
+            >
+          </li>
+        </ol>
+      </nav>
+      <main id="main" tabindex="-1">
+        <section id="intro" data-section="intro" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">01</span
+            ><span data-i18n="intro">Introduction</span>
+          </div>
+          <h1 data-i18n="name">Akniyet Baltabek</h1>
+          <p data-i18n="lead" class="lead">
+            I’m a third-year Information Systems student at Kazakh-British Technical University
+            (KBTU). My goal is to become a software engineer.
+          </p>
+          <a data-i18n="see" class="jump" href="#projects">Explore my projects</a>
+        </section>
+        <section id="education" data-section="education" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">02</span>
+            <h2 data-i18n="education">Education</h2>
+          </div>
+          <p data-i18n="study">
+            At KBTU, I study how software, databases and networks work together in information
+            systems.
+          </p>
+          <p data-i18n="school">
+            Before university, I attended the Atyrau regional school for gifted children, a national
+            gymnasium.
+          </p>
+        </section>
+        <section id="subjects" data-section="subjects" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">03</span>
+            <h2 data-i18n="subjects">Subjects</h2>
+          </div>
+          <dl>
+            <div>
+              <dt data-i18n="algorithms">Algorithms and data structures</dt>
+              <dd data-i18n="algorithmsNote">
+                I used graph traversal to explore how nodes connect.
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="databases">Databases</dt>
+              <dd data-i18n="databasesNote">
+                I used SQL joins to combine related records and transactions to group changes.
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="oop">Object-oriented programming</dt>
+              <dd data-i18n="oopNote">
+                I wrote Java classes to keep related data and methods together.
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="networks">Networking</dt>
+              <dd data-i18n="networksNote">
+                I used VLANs to separate groups of devices on a shared network.
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <section id="activities" data-section="activities" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">04</span>
+            <h2 data-i18n="activities">Activities</h2>
+          </div>
+          <p data-i18n="hobbies">
+            Outside university, I enjoy playing video games, playing musical instruments and
+            cooking.
+          </p>
+          <p data-i18n="work">
+            I’ve worked as an independent election observer, done social work at a public service
+            centre and worked as a crew member at the I'M fast-food restaurant.
+          </p>
+        </section>
+        <section id="projects" data-section="projects" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">05</span>
+            <h2 data-i18n="projects">Projects</h2>
+          </div>
+          <article>
+            <p data-i18n="campusTech" class="label">TypeScript</p>
+            <h3 data-i18n="campus">Smart Campus Room Availability Checker</h3>
+            <p data-i18n="problem">
+              A room can be free at the start of a requested booking but busy before it ends. I
+              worked on checking the full booking interval and explaining why a room was
+              unavailable.
+            </p>
+            <p data-i18n="achievement">
+              I put those rules to the test in TypeScript. My work on edge cases helped me connect
+              the booking logic to the explanation a student sees when a request fails.
+            </p>
+          </article>
+          <article>
+            <p data-i18n="marketTech" class="label">Angular / Django · Team project</p>
+            <h3 data-i18n="market">Opto-market</h3>
+            <p data-i18n="filter">
+              In our team’s marketplace application, I worked on product filters so buyers could
+              narrow the catalogue by category.
+            </p>
+            <p data-i18n="validation">
+              On the seller side, I worked on product form validation. I checked values such as
+              price, stock and minimum order quantity to catch invalid entries before submission.
+            </p>
+          </article>
+        </section>
+        <section id="plans" data-section="plans" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">06</span>
+            <h2 data-i18n="plans">Plans</h2>
+          </div>
+          <p data-i18n="goal">
+            I want to become a software engineer. I plan to build on my project work by practising
+            how to design, test and explain the rules behind an application.
+          </p>
+        </section>
+        <section id="contact" data-section="contact" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">07</span>
+            <h2 data-i18n="contact">Contact</h2>
+          </div>
+          <p data-i18n="reach">
+            I use GitHub as my professional contact point. You can find my public work on my
+            profile.
+          </p>
+          <a class="external" href="https://github.com/akniyetbaltabek"
+            >github.com/akniyetbaltabek</a
+          >
+        </section>
+        <section id="privacy" data-section="privacy" tabindex="-1">
+          <div class="heading">
+            <span class="number" aria-hidden="true">08</span>
+            <h2 data-i18n="privacy">Privacy</h2>
+          </div>
+          <p data-i18n="local">
+            This page has no analytics, login or contact form. It does not save a language
+            preference or set its own cookies.
+          </p>
+          <p data-i18n="external">
+            The hosting provider may process request data when you visit. Following my profile link
+            takes you to GitHub, where GitHub’s privacy policy applies.
+          </p>
+        </section>
+        <a data-i18n="top" href="#intro" class="top">Back to top</a>
+      </main>
+    </div>
+  </body>
+</html>
