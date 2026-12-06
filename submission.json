@@ -1,17 +1,22 @@
-{
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
-  "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
-  "has_auth": false,
-  "known_limitations": []
+﻿{
+    "student_id":  "24B031686",
+    "full_name":  "Akniyet Baltabek",
+    "group":  "Thu, 14 - 17",
+    "site_url":  "https://akniyetbaltabek.freedev.app",
+    "repo_url":  "https://github.com/akniyetbaltabek/tsis01-24B031686",
+    "release_tag":  "v1.0",
+    "vibe_platform":  "ChatGPT",
+    "vibe_project_url":  "https://chatgpt.com/share/6b157776-99ac-83eb-91a3-4c8d693fdab4",
+    "languages":  [
+                      "kk",
+                      "ru",
+                      "en"
+                  ],
+    "has_auth":  false,
+    "known_limitations":  [
+                              "Language preference may not persist when browser storage is unavailable.",
+                              "Hosted mobile checks used Chrome DevTools emulation; dedicated physical-device and screen-reader testing were not recorded.",
+                              "Independent usability testing involved one participant; device and browser were not recorded.",
+                              "Free hosting is subject to resource limits and service availability."
+                          ]
 }

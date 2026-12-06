@@ -142,3 +142,4 @@ T-140,,responsive,Open Russian mobile menu,All eight sections available,All eigh
 T-141,,responsive,Open Projects in English on mobile,Projects displayed and menu closed,Expected section displayed,PASS,2026-12-06,docs/evidence/15-deployed-mobile-projects-en.webp,
 T-142,,security,Inspect HTTPS connection,Secure connection,Chrome reported secure connection,PASS,2026-12-06,docs/evidence/16-deployed-https.webp,
 T-143,AC-02,navigation,Check section links and external profile,Navigation and links work,Student confirmed successful manual checks,PASS,2026-12-06,docs/06_deployment.md,
+T-144,,usability,Independent visitor tests published website,Smooth interaction without noticeable errors,Participant reported correct operation and smooth language switching,PASS,2026-12-06,docs/04_testing.md,

@@ -30,4 +30,4 @@ Keep source text in UTF-8 and section anchors stable. Check all three languages,
 
 ## Release status
 
-Local regression testing is recorded in [the testing report](docs/04_testing.md). Public deployment and launch verification are pending. Review files for private data before committing. See [sources and licences](LICENSES.md).
+Local regression testing is recorded in [the testing report](docs/04_testing.md). The [public website](https://akniyetbaltabek.freedev.app) is hosted on InfinityFree over HTTPS. Launch verification and independent visitor feedback are recorded in [deployment](docs/06_deployment.md) and [testing](docs/04_testing.md). The submission release is designated v1.0. Review files for private data before committing. See [sources and licences](LICENSES.md).

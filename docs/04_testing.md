@@ -11,14 +11,14 @@ The student confirmed these five outcomes in the project discussion. These notes
 | Test | Observation |
 |---|---|
 | T-01 | Kazakh remained selected after F5. The later browser audit covers Russian separately. |
-| T-02 | Escape closed the open mobile menu. Focus return still needs a separate check. |
+| T-02 | Escape closed the open mobile menu. Focus return was checked in the later browser audit and regression runs. |
 | T-03 | Switching language while reading Projects kept that section in view. |
 | T-04 | The contact link opened the intended GitHub profile. |
 | T-05 | All eight navigation links worked. |
 
 ## Content and layout inspection
 
-T-06 through T-09 and T-17 are assistant inspections of the English content in src/content.js and the section bindings in src/index.html. The introduction names the student, degree and goal. Education covers the gymnasium and KBTU. Coursework includes graph traversal, SQL, Java and VLANs. The two project descriptions distinguish booking checks from team marketplace work. Activities cover three hobbies and three roles. The privacy notice identifies portfolio.lang and external providers. T-10 covers only the visible mobile examples. Final translation accuracy requires the student's review.
+T-06 through T-09 and T-17 are assistant inspections of the English content in src/content.js and the section bindings in src/index.html. The introduction names the student, degree and goal. Education covers the gymnasium and KBTU. Coursework includes graph traversal, SQL, Java and VLANs. The two project descriptions distinguish booking checks from team marketplace work. Activities cover three hobbies and three roles. The privacy notice identifies portfolio.lang and external providers. T-10 covers only the visible mobile examples. Final translation accuracy was reviewed separately by the student (see below).
 
 ## Automated checks
 
@@ -27,7 +27,7 @@ Run `node tests/check.cjs` from the repository root. The captured output in docs
 
 ## Cross-browser audit before fixes
 
-The assistant ran Playwright against the local snapshot at 8e0e970. The three results tables contain 85 passes and 6 failures. Chromium recorded 29 passes and two failures, including a separate successful HTTPS request to the GitHub profile. Firefox and WebKit each recorded 28 passes and two failures. These are engine checks. Physical devices, screen readers and the public hosting environment still need separate consideration.
+The assistant ran Playwright against the local snapshot at 8e0e970. The three results tables contain 85 passes and 6 failures. Chromium recorded 29 passes and two failures, including a separate successful HTTPS request to the GitHub profile. Firefox and WebKit each recorded 28 passes and two failures. These are engine checks. Physical devices and screen readers were outside that audit; hosted checks are recorded below.
 
 Rows T-01 through T-17 retain the earlier local checks. Rows T-18 onward transcribe the browser results. The date is 6 December 2026. The original scripts, environment hashes, logs and rerun instructions are in [audit-before](evidence/audit-before/README.md). Keep those files unchanged when retesting. Screenshot 08 confirms the student also ran all six static checks on Windows.
 
@@ -98,7 +98,7 @@ To repeat the focused checks with Python and Playwright installed, run `py tests
 
 ## Remaining evidence
 
-Record the student translation review, regression checks after any further changes, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.
+The translation review, independent usability session and hosted checks are recorded below. The final release is designated v1.0; its exact SHA is obtained from Git after tagging.
 
 ## Hosted website verification
 
@@ -119,6 +119,53 @@ Screenshots 09-16 provide deployment evidence.
 Additional details are recorded in 06_deployment.md.
 
 These results are separate from the 123 local
-automated regression checks. Independent user
-testing and final translation review require
-separate confirmation.
+automated regression checks. Independent user testing and final translation review are recorded below.
+
+## Student translation review
+
+The student reviewed the side-by-side Kazakh,
+Russian and English translations on 6 December 2026.
+No significant translation problems were identified.
+
+## Independent usability testing
+
+Date: 6 December 2026
+Participant: One friend of the student
+Website: https://akniyetbaltabek.freedev.app
+
+The participant tested the published website and
+reported that it worked correctly, language switching
+was smooth and no errors were noticed.
+
+Result: PASS based on participant feedback.
+
+The participant's personal details were not collected
+for the report. Device and browser details were not
+recorded.
+
+## Repository history security review
+
+On 6 December 2026 the student inspected all
+13 existing Git commits.
+
+A filename search checked for environment files,
+private keys and credential-related filenames.
+
+A content search across all commits checked common
+GitHub token formats, API key patterns and private
+key headers.
+
+Neither search returned any matches.
+
+The assistant also visually reviewed the 16 evidence
+screenshots. No visible passwords or tokens were
+identified.
+
+These checks reduce the risk of accidental disclosure
+but do not guarantee the absence of every possible
+secret.
+
+
+## Final package static check
+
+On 6 December 2026, the assistant ran `node tests/check.cjs` on the supplied final archive. All six static checks passed; the four source files totalled 39,459 bytes in this snapshot. This is a separate repeat of T-11 through T-16, not six new CSV records. The CSV contains 144 records: 138 PASS and six historical FAIL. The 123 browser checks refer to the recorded local regression suite; grouped CSV records are not individual browser assertions.

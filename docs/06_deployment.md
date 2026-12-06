@@ -1,4 +1,4 @@
-﻿# Deployment and launch
+# Deployment and launch
 
 ## Hosting platform
 
@@ -10,7 +10,9 @@ https://akniyetbaltabek.freedev.app
 
 ## Release tag
 
-v1.0 (planned for final submission).
+v1.0 (final release designation; tag and exact SHA to be obtained after the final commit).
+
+Source revision: 050c3e5. Deployment evidence commit: a544764.
 
 ## Launch date
 
@@ -66,8 +68,7 @@ InfinityFree applies free hosting resource limits.
 New domains may require DNS propagation time.
 
 Hosted mobile checks used browser emulation.
-Physical-device and independent user testing are
-not established by these deployment screenshots.
+Physical-device testing is not established by these screenshots. Independent visitor feedback is documented in 04_testing.md.
 
 The website does not require authentication,
 a database or a contact form.

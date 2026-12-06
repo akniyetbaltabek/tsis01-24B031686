@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+﻿Repository: https://github.com/akniyetbaltabek/tsis01-24B031686
+Vibe platform: ChatGPT
+AI workflow shared conversation: https://chatgpt.com/share/6b157776-99ac-83eb-91a3-4c8d693fdab4

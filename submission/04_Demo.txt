@@ -1,4 +1,8 @@
-URL: https://
+URL: https://akniyetbaltabek.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- Language preference may not persist when browser storage is unavailable.
+- Hosted mobile checks used Chrome DevTools emulation; dedicated physical-device and screen-reader testing were not recorded.
+- Independent usability testing involved one participant; device and browser were not recorded.
+- Free hosting is subject to resource limits and service availability.
