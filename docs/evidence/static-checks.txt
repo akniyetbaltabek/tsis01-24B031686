@@ -1,0 +1,7 @@
+PASS T-11 section markers and internal links
+PASS T-12 grading controls
+PASS T-13 translations and metadata
+PASS T-14 asset paths and HTTPS links
+Four source files: 36596 bytes
+PASS T-15 release size below 1 MB
+PASS T-16 JavaScript syntax
