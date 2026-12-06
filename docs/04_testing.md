@@ -33,7 +33,7 @@ Rows T-01 through T-17 retain the earlier local checks. Rows T-18 onward transcr
 
 ## Acceptance coverage
 
-All nine criteria passed within the local scope. The two open defects concern additional keyboard and failure scenarios.
+All nine criteria passed within the local scope. The two defects found during the first audit concern additional keyboard and failure scenarios.
 
 | Criterion | Browser test IDs |
 |---|---|
@@ -52,10 +52,21 @@ AC-07 includes 144 combinations of eight sections, three languages, two widths a
 ## Defects and corrections
 
 - The first prototype requested a missing favicon. The current page embeds an SVG. The AB icon is visible in screenshots 02–04.
-- D-01 remains open. Focus a desktop navigation link at 1440 px and resize to 375 px. Focus falls back to the body when the index closes. Move focus to the visible menu button if the focused link becomes hidden. Check the reverse transition as well.
-- D-02 remains open. Block content.js and reload. The English text remains readable but the language controls appear usable. Blocking app.js produced the same symptom in the supplementary extra.log files. Start with unavailable language controls and enable them only after successful setup. Verify navigation separately in both failure cases.
+- D-01 was reproduced in all three engines. At the 760 px breakpoint, the focused link disappeared. The corrected handler remembers the link and transfers focus to Menu. On expansion it restores a visible link. T-109, T-111 and T-113 passed.
+- D-02 was reproduced in all three engines. The buttons looked available when a script failed. They now start disabled and become available after dictionary validation and event registration. An intermediate Firefox run exposed restored button state on reload. Setting autocomplete="off" on the buttons addressed this case. T-110, T-112 and T-114 passed.
 
-The selected fix must be tested before closure. Preserve the failing rows and append the regression results.
+## Regression results
+
+The original audit recorded 85 passes and six failures across 91 checks. Its failing rows remain in tests.csv as historical evidence. A separate expanded suite used identical checks on both snapshots. Each engine ran 37 main checks, two delayed loads and two reload checks. The six new CSV rows summarise defect retests. The [comparison table](evidence/debug-evidence/comparison.csv) contains individual outcomes.
+
+| Engine | Original code | Corrected code |
+|---|---|---|
+| Chromium 158 | 30/41 | 41/41 |
+| Firefox 153 | 30/41 | 41/41 |
+| WebKit 26.5 | 30/41 | 41/41 |
+| Total | 90/123 | 123/123 |
+
+The assistant ran these local browser tests. Source hashes match the corrected files. All six static checks also passed on the corrected 38,809-byte snapshot. Run the commands in [the debugging notes](evidence/DEBUGGING.md) from the repository root. Record later runs separately.
 
 ## Size, security and recovery
 
@@ -65,4 +76,4 @@ The portfolio has no forms or authentication. It accepts three stored language v
 
 ## Remaining evidence
 
-Record the student translation review, both regression checks, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.
+Record the student translation review, regression checks after any further changes, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.

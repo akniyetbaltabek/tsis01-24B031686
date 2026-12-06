@@ -49,7 +49,22 @@ function setMenu(open) {
 
 index.classList.add("enhanced");
 setMenu(false);
-mobile.addEventListener("change", () => setMenu(false));
+let previousIndexLink = null;
+mobile.addEventListener("change", () => {
+  const focused = document.activeElement;
+  const collapsing = mobile.matches && index.contains(focused);
+  const expanding = !mobile.matches && focused === menu;
+
+  setMenu(false);
+  if (collapsing) {
+    previousIndexLink = focused;
+    menu.focus();
+  } else if (expanding) {
+    const target = previousIndexLink || index.querySelector("[aria-current]") || links[0];
+    target.focus();
+  }
+  if (!mobile.matches) previousIndexLink = null;
+});
 menu.addEventListener("click", () => setMenu(index.hidden));
 
 document.addEventListener("keydown", (event) => {
@@ -105,36 +120,55 @@ function markSection() {
   }
 }
 
-selectLanguage(savedLanguage());
+function initializeLanguages() {
+  if (typeof portfolioContent === "undefined" || !portfolioContent) return;
 
-for (const button of languages) {
-  button.addEventListener("click", () => {
-    const language = button.dataset.label;
-    const section = readingSection();
-    const before = section.getBoundingClientRect();
-    const headerHeight = document.querySelector("header").offsetHeight;
-    const bottomAligned =
-      before.top > headerHeight + 30 &&
-      window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
-    const progress = Math.max(0, (headerHeight - before.top) / before.height);
-    selectLanguage(language);
-    const after = section.getBoundingClientRect();
-    const desiredTop = progress
-      ? headerHeight - progress * after.height
-      : before.top;
-    if (bottomAligned) {
-      window.scrollBy(0, after.top - headerHeight - 16);
-    } else {
-      window.scrollBy(0, after.top - desiredTop);
-    }
-    markSection();
-    try {
-      localStorage.setItem(storageKey, language);
-    } catch {
-      // The selected language still works for this visit.
-    }
+  const keys = [
+    "description",
+    ...Array.from(document.querySelectorAll("[data-i18n]"), (el) => el.dataset.i18n),
+    ...Array.from(document.querySelectorAll("[data-label]"), (el) => el.dataset.label),
+  ];
+  const ready = languages.every((button) => {
+    const strings = portfolioContent[button.dataset.label];
+    return keys.every((key) => typeof strings?.[key] === "string" && strings[key].trim());
   });
+  if (!ready) return;
+
+  selectLanguage(savedLanguage());
+
+  for (const button of languages) {
+    button.addEventListener("click", () => {
+      const language = button.dataset.label;
+      const section = readingSection();
+      const before = section.getBoundingClientRect();
+      const headerHeight = document.querySelector("header").offsetHeight;
+      const bottomAligned =
+        before.top > headerHeight + 30 &&
+        window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+      const progress = Math.max(0, (headerHeight - before.top) / before.height);
+      selectLanguage(language);
+      const after = section.getBoundingClientRect();
+      const desiredTop = progress
+        ? headerHeight - progress * after.height
+        : before.top;
+      if (bottomAligned) {
+        window.scrollBy(0, after.top - headerHeight - 16);
+      } else {
+        window.scrollBy(0, after.top - desiredTop);
+      }
+      markSection();
+      try {
+        localStorage.setItem(storageKey, language);
+      } catch {
+        // The selected language still works for this visit.
+      }
+    });
+  }
+
+  for (const button of languages) button.disabled = false;
 }
+
+initializeLanguages();
 
 window.addEventListener("scroll", markSection, { passive: true });
 window.addEventListener("resize", markSection);

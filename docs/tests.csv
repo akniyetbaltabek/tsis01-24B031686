@@ -42,9 +42,9 @@ T-40,AC-09,chromium,write failure,en kk en ru en with injected exception,"['en',
 T-41,,chromium,Skip link,Visible outline and main focus,"('rgb(148, 80, 25) solid 3px', 'main')",PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
 T-42,,chromium,"Tab, open, Escape","First link reached, menu closed, focus restored","('<a href=""#intro"" aria-current=""location""><span aria-hidden=""true"">01</span><span', 'menu')",PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
 T-43,,chromium,Keyboard Projects,Menu closes and Projects receives focus,projects,PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
-T-44,,chromium,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/chromium/results.csv,D-01 open
+T-44,,chromium,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/chromium/results.csv,D-01 fixed in debugging. See T-109 to T-114.
 T-45,,chromium,Scripts disabled,English and working direct navigation,http://127.0.0.1:43983/#projects,PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
-T-46,,chromium,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/chromium/results.csv,D-02 open
+T-46,,chromium,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/chromium/results.csv,D-02 fixed in debugging. See T-109 to T-114.
 T-47,AC-07,chromium,Manual scroll to end,Privacy remains in view,"(155.578125, 98.828125)",PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
 T-48,,chromium,Normal local loads,No uncaught errors or HTTP failures,[],PASS,2026-12-06,docs/evidence/audit-before/chromium/results.csv,
 T-49,AC-01,firefox,intro plans English content,"Find Akniyet Baltabek, Information Systems, software engineer",Missing [],PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
@@ -72,9 +72,9 @@ T-70,AC-09,firefox,write failure,en kk en ru en with injected exception,"['en', 
 T-71,,firefox,Skip link,Visible outline and main focus,"('rgb(148, 80, 25) solid 3px', 'main')",PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
 T-72,,firefox,"Tab, open, Escape","First link reached, menu closed, focus restored","('<a href=""#intro"" aria-current=""location""><span aria-hidden=""true"">01</span><span', 'menu')",PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
 T-73,,firefox,Keyboard Projects,Menu closes and Projects receives focus,projects,PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
-T-74,,firefox,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/firefox/results.csv,D-01 open
+T-74,,firefox,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/firefox/results.csv,D-01 fixed in debugging. See T-109 to T-114.
 T-75,,firefox,Scripts disabled,English and working direct navigation,http://127.0.0.1:44777/#projects,PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
-T-76,,firefox,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/firefox/results.csv,D-02 open
+T-76,,firefox,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/firefox/results.csv,D-02 fixed in debugging. See T-109 to T-114.
 T-77,AC-07,firefox,Manual scroll to end,Privacy remains in view,"(183.21665954589844, 127.19999694824219)",PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
 T-78,,firefox,Normal local loads,No uncaught errors or HTTP failures,[],PASS,2026-12-06,docs/evidence/audit-before/firefox/results.csv,
 T-79,AC-01,webkit,intro plans English content,"Find Akniyet Baltabek, Information Systems, software engineer",Missing [],PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
@@ -102,8 +102,14 @@ T-100,AC-09,webkit,write failure,en kk en ru en with injected exception,"['en', 
 T-101,,webkit,Skip link,Visible outline and main focus,"('3px solid rgb(148, 80, 25)', 'main')",PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
 T-102,,webkit,"Tab, open, Escape","First link reached, menu closed, focus restored","('<a href=""#intro"" aria-current=""location""><span aria-hidden=""true"">01</span><span', 'menu')",PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
 T-103,,webkit,Keyboard Projects,Menu closes and Projects receives focus,projects,PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
-T-104,,webkit,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/webkit/results.csv,D-01 open
+T-104,,webkit,Resize with focused desktop link,Focus stays on a visible control,"<body> <a data-i18n=""skip"" class=""skip"" href=""#main"">Skip to content</a>",FAIL,2026-12-06,docs/evidence/audit-before/webkit/results.csv,D-01 fixed in debugging. See T-109 to T-114.
 T-105,,webkit,Scripts disabled,English and working direct navigation,http://127.0.0.1:36511/#projects,PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
-T-106,,webkit,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/webkit/results.csv,D-02 open
+T-106,,webkit,Block content.js,Working Russian or unavailable controls hidden/disabled,en with enabled RU,FAIL,2026-12-06,docs/evidence/audit-before/webkit/results.csv,D-02 fixed in debugging. See T-109 to T-114.
 T-107,AC-07,webkit,Manual scroll to end,Privacy remains in view,"(184.265625, 127.953125)",PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
 T-108,,webkit,Normal local loads,No uncaught errors or HTTP failures,[],PASS,2026-12-06,docs/evidence/audit-before/webkit/results.csv,
+T-109,,chromium,"Focus a navigation link, resize to mobile and return to desktop. Also expand with Menu focused.",Focus stays visible in both directions,All three focus transitions passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-01 regression
+T-110,,chromium,"Block each script, delay loading, supply incomplete translations and repeat after a successful visit",Unavailable controls stay disabled and English navigation works,All eight startup and failure checks passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-02 regression
+T-111,,firefox,"Focus a navigation link, resize to mobile and return to desktop. Also expand with Menu focused.",Focus stays visible in both directions,All three focus transitions passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-01 regression
+T-112,,firefox,"Block each script, delay loading, supply incomplete translations and repeat after a successful visit",Unavailable controls stay disabled and English navigation works,All eight startup and failure checks passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-02 regression
+T-113,,webkit,"Focus a navigation link, resize to mobile and return to desktop. Also expand with Menu focused.",Focus stays visible in both directions,All three focus transitions passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-01 regression
+T-114,,webkit,"Block each script, delay loading, supply incomplete translations and repeat after a successful visit",Unavailable controls stay disabled and English navigation works,All eight startup and failure checks passed,PASS,2026-12-06,docs/evidence/debug-evidence/comparison.csv,D-02 regression
