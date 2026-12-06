@@ -1,0 +1,7 @@
+chromium 158.0.8127.0
+PASS R-01 disabled cursor without content.js
+PASS R-01 disabled cursor without app.js
+PASS R-02 accessible names and enabled cursors in kk
+PASS R-02 accessible names and enabled cursors in ru
+PASS R-02 accessible names and enabled cursors in en
+PASS R-06 focus and menu visibility across 760 and 761 px twice

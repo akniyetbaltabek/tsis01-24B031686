@@ -88,6 +88,14 @@ The [logs](evidence/refactor-logs/summary.csv) record assistant-run local tests.
 
 See the [refactoring notes](evidence/REFACTORING.md) for the changes and repeat commands. Run them from the repository root with a separate checkout of 8f96b87 as the baseline.
 
+## Checks after the code review
+
+The review of 2ebb1cc reported 39,577 bytes. The earlier refactoring archive measured 39,387 bytes. Converting the 190 LF endings in app.js to CRLF accounts for the difference. The reviewed changes to labels and cursor rules bring the four files to 39,649 bytes in the tested CRLF copy. The student should retain the measurement printed by the local checkout if it differs.
+
+The assistant reran six static checks and the full local suite on the revised files. Chromium, Firefox and WebKit each passed 37 audit checks, two delayed loads and two reloads with blocked scripts. Per-engine results.csv, loading.log and reload.log are under docs/evidence/review. The new review.log files record six additional groups per engine covering cursors, accessible names and focus at the breakpoint. T-122 through T-133 summarise these results. The earlier visual comparison applies to the refactoring stage only.
+
+To repeat the focused checks with Python and Playwright installed, run `py tests/review.py chromium` from the project root. Repeat with firefox and webkit. These checks use browser accessibility names and do not simulate a screen reader.
+
 ## Remaining evidence
 
 Record the student translation review, regression checks after any further changes, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.
