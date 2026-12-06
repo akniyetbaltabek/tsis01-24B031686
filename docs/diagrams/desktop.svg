@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="920" viewBox="0 0 1040 920"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#37596c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="20" y="32" font-family="Arial, sans-serif" font-size="19" text-anchor="start" fill="#183444">Desktop   /   1440 px, scaled</text>
+<rect x="16" y="50" width="1008" height="58" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="31" y="86" font-family="Arial, sans-serif" font-size="17" text-anchor="start" fill="#183444">AB     /     Personal portfolio</text>
+<rect x="850" y="61" width="48" height="36" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="874.0" y="84.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">KK</text>
+<rect x="906" y="61" width="48" height="36" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="930.0" y="84.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">RU</text>
+<rect x="962" y="61" width="48" height="36" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="986.0" y="84.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">EN</text>
+<rect x="16" y="128" width="233" height="342" rx="4" fill="#ffffff" stroke="#79909c"/>
+<text x="37" y="161" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">SECTION INDEX</text>
+<text x="37" y="202" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Intro</text>
+<text x="37" y="236" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Education</text>
+<text x="37" y="270" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Subjects</text>
+<text x="37" y="304" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Activities</text>
+<text x="37" y="338" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Projects</text>
+<text x="37" y="372" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Plans</text>
+<text x="37" y="406" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Contact</text>
+<text x="37" y="440" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">Privacy</text>
+<rect x="272" y="128" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="160" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">01    Intro</text>
+<text x="290" y="188" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Name, major and career goal</text>
+<rect x="272" y="224" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="256" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">02    Education</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">School and KBTU</text>
+<rect x="272" y="320" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="352" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">03    Subjects</text>
+<text x="290" y="380" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Courses and learning examples</text>
+<rect x="272" y="416" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="448" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">04    Activities</text>
+<text x="290" y="476" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Hobbies, election observation and work</text>
+<rect x="272" y="512" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="544" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">05    Projects</text>
+<text x="290" y="572" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Smart Campus and Opto-market</text>
+<rect x="272" y="608" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="640" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">06    Plans</text>
+<text x="290" y="668" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Next steps in software engineering</text>
+<rect x="272" y="704" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="736" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">07    Contact</text>
+<text x="290" y="764" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Open GitHub profile</text>
+<rect x="272" y="800" width="752" height="82" rx="4" fill="#f9fafb" stroke="#79909c"/>
+<text x="290" y="832" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">08    Privacy</text>
+<text x="290" y="860" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#183444">Language storage and external links</text></svg>

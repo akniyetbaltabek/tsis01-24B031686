@@ -1,0 +1,20 @@
+@startuml
+actor Visitor
+boundary "Portfolio" as Page
+control "app.js" as App
+participant "content.js" as Text
+database "localStorage" as Store
+Visitor -> Page : Select KK in Projects
+Page -> App : Select kk and retain section
+App -> Text : Read kk strings
+Text --> App : Content, labels and metadata
+App -> Page : Update text, lang, title and selection
+App -> Store : Save portfolio.lang
+alt Write succeeds
+  Store --> App : Preference saved
+else Write fails
+  Store --> App : Storage error
+  App -> App : Keep kk in memory
+end
+Page --> Visitor : Projects remains visible in Kazakh
+@enduml

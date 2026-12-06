@@ -1,0 +1,19 @@
+@startuml
+left to right direction
+package "Static release served by InfinityFree" {
+  [index.html] as Page
+  [styles.css] as CSS
+  [app.js] as App
+  [content.js] as Text
+  Page --> CSS : loads
+  Page --> App : loads
+  Page --> Text : loads first
+  App --> Text : reads strings
+}
+component "Browser DOM" as DOM
+component "Browser localStorage" as Store
+component "GitHub profile" as Git
+App --> DOM : updates
+App --> Store : optional read/write
+Page --> Git : HTTPS link
+@enduml

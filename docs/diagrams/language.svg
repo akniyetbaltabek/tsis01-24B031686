@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#37596c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<rect x="17" y="15" width="166" height="45" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="100.0" y="42.5" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">Visitor</text>
+<path d="M100 60L100 551" stroke="#37596c" stroke-width="1.4" />
+<rect x="227" y="15" width="166" height="45" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="310.0" y="42.5" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">Portfolio</text>
+<path d="M310 60L310 551" stroke="#37596c" stroke-width="1.4" />
+<rect x="437" y="15" width="166" height="45" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="520.0" y="42.5" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">app.js</text>
+<path d="M520 60L520 551" stroke="#37596c" stroke-width="1.4" />
+<rect x="647" y="15" width="166" height="45" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="730.0" y="42.5" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">content.js</text>
+<path d="M730 60L730 551" stroke="#37596c" stroke-width="1.4" />
+<rect x="857" y="15" width="166" height="45" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="940.0" y="42.5" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">localStorage</text>
+<path d="M940 60L940 551" stroke="#37596c" stroke-width="1.4" />
+<text x="205.0" y="95" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Select KK in Projects</text>
+<path d="M100 105L310 105" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="415.0" y="148" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Select kk, retain section</text>
+<path d="M310 158L520 158" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="625.0" y="201" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Read kk strings</text>
+<path d="M520 211L730 211" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="625.0" y="254" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Text and metadata</text>
+<path d="M730 264L520 264" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="415.0" y="307" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Update page and lang</text>
+<path d="M520 317L310 317" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="730.0" y="360" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Save portfolio.lang</text>
+<path d="M520 370L940 370" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="730.0" y="413" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Success: preference saved</text>
+<path d="M940 423L520 423" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="730.0" y="466" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Failure: keep kk in memory</text>
+<path d="M940 476L520 476" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="205.0" y="519" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#183444">Projects stays in view</text>
+<path d="M310 529L100 529" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/></svg>

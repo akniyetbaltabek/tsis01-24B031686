@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#37596c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="30" y="34" font-family="Arial, sans-serif" font-size="20" text-anchor="start" fill="#183444">Static release served by InfinityFree</text>
+<rect x="30" y="58" width="620" height="440" rx="4" fill="#fafcfd" stroke="#79909c"/>
+<rect x="70" y="215" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="162.5" y="247.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">index.html</text>
+<rect x="420" y="95" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="512.5" y="127.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">styles.css</text>
+<rect x="420" y="215" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="512.5" y="247.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">app.js</text>
+<rect x="420" y="405" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="512.5" y="437.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">content.js</text>
+<rect x="815" y="95" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="907.5" y="127.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">Browser DOM</text>
+<rect x="815" y="257" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="907.5" y="289.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">Browser localStorage</text>
+<rect x="815" y="465" width="185" height="54" rx="4" fill="#f0f4f6" stroke="#79909c"/>
+<text x="907.5" y="497.0" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#183444">GitHub profile</text>
+<path d="M255 224L420 122" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="310" y="158" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">loads</text>
+<path d="M255 242L420 242" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="310" y="231" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">loads</text>
+<path d="M255 267L420 432" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="272" y="368" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">loads first</text>
+<path d="M513 269L513 405" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="529" y="345" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">reads strings</text>
+<path d="M605 224L815 122" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="670" y="154" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">updates</text>
+<path d="M605 252L815 284" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="660" y="249" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">optional read/write</text>
+<path d="M163 269L163 492" stroke="#37596c" stroke-width="1.4" />
+<path d="M163 492L815 492" stroke="#37596c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="660" y="480" font-family="Arial, sans-serif" font-size="16" text-anchor="start" fill="#183444">HTTPS link</text></svg>
