@@ -7,7 +7,6 @@
   --header: 76px;
   --serif: Georgia, "Times New Roman", serif;
   --mono: "Courier New", monospace;
-  scroll-padding-top: calc(var(--header) + 16px);
 }
 * {
   box-sizing: border-box;
@@ -327,4 +326,45 @@ article .label {
     animation: none !important;
     transition: none !important;
   }
+}
+
+.heading > :last-child,
+nav a span,
+.layout > * {
+  min-width: 0;
+}
+.languages button {
+  cursor: pointer;
+}
+html {
+  overflow-anchor: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  nav a,
+  .languages button {
+    transition:
+      color 150ms ease,
+      background-color 150ms ease,
+      border-color 150ms ease;
+  }
+  nav.enhanced:not([hidden]) {
+    animation: reveal 160ms ease-out;
+  }
+  section:target .heading {
+    animation: reveal 180ms ease-out;
+  }
+  @keyframes reveal {
+    from {
+      opacity: 0.78;
+      transform: translateY(-3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+section,
+main {
+  scroll-margin-top: calc(var(--header) + 16px);
 }

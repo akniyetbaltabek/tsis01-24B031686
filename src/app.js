@@ -3,7 +3,8 @@
 function applyLanguage(language) {
   const strings = portfolioContent[language];
   document.documentElement.lang = language;
-  document.querySelector('meta[name="description"]').content = strings.description;
+  document.querySelector('meta[name="description"]').content =
+    strings.description;
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     element.textContent = strings[element.dataset.i18n];
   });
@@ -12,7 +13,27 @@ function applyLanguage(language) {
   });
 }
 
-applyLanguage("en");
+const storageKey = "portfolio.lang";
+const languages = [...document.querySelectorAll(".languages button")];
+
+function savedLanguage() {
+  try {
+    const value = localStorage.getItem(storageKey);
+    return ["kk", "ru", "en"].includes(value) ? value : "en";
+  } catch {
+    return "en";
+  }
+}
+
+function selectLanguage(language) {
+  applyLanguage(language);
+  for (const button of languages) {
+    button.setAttribute(
+      "aria-pressed",
+      String(button.dataset.label === language),
+    );
+  }
+}
 
 const menu = document.querySelector("#menu");
 const index = document.querySelector("#index");
@@ -39,7 +60,8 @@ document.addEventListener("keydown", (event) => {
 });
 
 document.addEventListener("click", (event) => {
-  if (!menu.contains(event.target) && !index.contains(event.target)) setMenu(false);
+  if (!menu.contains(event.target) && !index.contains(event.target))
+    setMenu(false);
 });
 
 document.addEventListener("focusin", (event) => {
@@ -48,29 +70,70 @@ document.addEventListener("focusin", (event) => {
 
 index.addEventListener("click", (event) => {
   const link = event.target.closest("a");
-  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+    return;
   setMenu(false);
   document.querySelector(link.hash).focus({ preventScroll: true });
 });
 
-function markSection() {
+function readingSection() {
   const threshold = document.querySelector("header").offsetHeight + 30;
-  const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  const atEnd =
+    window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
   let current = sections[0];
   for (const section of sections) {
     if (section.getBoundingClientRect().top <= threshold) current = section;
   }
   if (atEnd) {
-    const target = sections.find((section) => "#" + section.id === location.hash);
+    const target = sections.find(
+      (section) => "#" + section.id === location.hash,
+    );
     current =
       target && target.getBoundingClientRect().top >= threshold - 20
         ? target
         : sections[sections.length - 1];
   }
+  return current;
+}
+
+function markSection() {
+  const current = readingSection();
   for (const link of links) {
-    if (link.hash === "#" + current.id) link.setAttribute("aria-current", "location");
+    if (link.hash === "#" + current.id)
+      link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
   }
+}
+
+selectLanguage(savedLanguage());
+
+for (const button of languages) {
+  button.addEventListener("click", () => {
+    const language = button.dataset.label;
+    const section = readingSection();
+    const before = section.getBoundingClientRect();
+    const headerHeight = document.querySelector("header").offsetHeight;
+    const bottomAligned =
+      before.top > headerHeight + 30 &&
+      window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    const progress = Math.max(0, (headerHeight - before.top) / before.height);
+    selectLanguage(language);
+    const after = section.getBoundingClientRect();
+    const desiredTop = progress
+      ? headerHeight - progress * after.height
+      : before.top;
+    if (bottomAligned) {
+      window.scrollBy(0, after.top - headerHeight - 16);
+    } else {
+      window.scrollBy(0, after.top - desiredTop);
+    }
+    markSection();
+    try {
+      localStorage.setItem(storageKey, language);
+    } catch {
+      // The selected language still works for this visit.
+    }
+  });
 }
 
 window.addEventListener("scroll", markSection, { passive: true });

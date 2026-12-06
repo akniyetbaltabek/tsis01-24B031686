@@ -8,9 +8,21 @@
       name="description"
       content="My coursework at KBTU, my contributions to Smart Campus and Opto-market, and my plans to become a software engineer."
     />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23086253%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22bold%22%20font-size%3D%2237%22%20fill%3D%22%23faf9f5%22%3EAB%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="./styles.css" />
     <script defer src="./content.js"></script>
     <script defer src="./app.js"></script>
+    <noscript
+      ><style>
+        .languages {
+          display: none;
+        }
+      </style></noscript
+    >
   </head>
   <body>
     <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
@@ -23,22 +35,10 @@
           <span data-i18n="menu">Menu</span>
         </button>
         <div class="languages" role="group" aria-label="Language" data-label="language">
-          <button
-            data-testid="lang-kk"
-            data-label="kk"
-            aria-label="Kazakh (unavailable)"
-            aria-pressed="false"
-            disabled
-          >
+          <button data-testid="lang-kk" data-label="kk" aria-label="Kazakh" aria-pressed="false">
             KK
           </button>
-          <button
-            data-testid="lang-ru"
-            data-label="ru"
-            aria-label="Russian (unavailable)"
-            aria-pressed="false"
-            disabled
-          >
+          <button data-testid="lang-ru" data-label="ru" aria-label="Russian" aria-pressed="false">
             RU
           </button>
           <button data-testid="lang-en" data-label="en" aria-label="English" aria-pressed="true">
@@ -226,8 +226,10 @@
             <h2 data-i18n="privacy">Privacy</h2>
           </div>
           <p data-i18n="local">
-            This page has no analytics, login or contact form. It does not save a language
-            preference or set its own cookies.
+            When you choose a language, this page saves only that preference in your browser’s local
+            storage under portfolio.lang. Clear this site’s data in your browser to remove it. If
+            storage is blocked, you can still switch languages. The page has no analytics, login or
+            contact form and sets no cookies of its own.
           </p>
           <p data-i18n="external">
             The hosting provider may process request data when you visit. Following my profile link
