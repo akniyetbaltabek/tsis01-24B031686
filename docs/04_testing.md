@@ -10,7 +10,7 @@ The student confirmed these five outcomes in the project discussion. These notes
 
 | Test | Observation |
 |---|---|
-| T-01 | Kazakh remained selected after F5. Repeat with Russian for the exact AC-08 scenario. |
+| T-01 | Kazakh remained selected after F5. The later browser audit covers Russian separately. |
 | T-02 | Escape closed the open mobile menu. Focus return still needs a separate check. |
 | T-03 | Switching language while reading Projects kept that section in view. |
 | T-04 | The contact link opened the intended GitHub profile. |
@@ -24,26 +24,45 @@ T-06 through T-09 and T-17 are assistant inspections of the English content in s
 
 Run `node tests/check.cjs` from the repository root. The captured output in docs/evidence/static-checks.txt comes from an assistant run on the supplied iteration 2 source. T-11 through T-16 inspect files. Browser behaviour requires separate checks. Repeat after changing the release.
 
-## Coverage and remaining work
 
-| Criterion | Evidence | Follow-up |
-|---|---|---|
-| AC-01 | T-06 | Confirm final wording |
-| AC-02 | T-05, T-11 | Repeat on the hosted site |
-| AC-03 | T-07 | Confirm school wording |
-| AC-04 | T-08 | Check final project descriptions |
-| AC-05 | T-09 | Confirm final activity descriptions |
-| AC-06 | T-04, T-17 | Retest hosted link |
-| AC-07 | T-03, T-10, T-13 | Verify live metadata, language and controls in each locale |
-| AC-08 | T-01 | Repeat with Russian |
-| AC-09 | Pending independent execution | Exercise invalid values and blocked reads and writes |
+## Cross-browser audit before fixes
 
-A PASS in tests.csv applies only to the stated steps. The second-person usability session, cross-browser checks, complete accessibility checks and hosted HTTPS tests are pending. Record actual outcomes and fixes before release.
+The assistant ran Playwright against the local snapshot at 8e0e970. The three results tables contain 85 passes and 6 failures. Chromium recorded 29 passes and two failures, including a separate successful HTTPS request to the GitHub profile. Firefox and WebKit each recorded 28 passes and two failures. These are engine checks. Physical devices, screen readers and the public hosting environment still need separate consideration.
+
+Rows T-01 through T-17 retain the earlier local checks. Rows T-18 onward transcribe the browser results. The date is 6 December 2026. The original scripts, environment hashes, logs and rerun instructions are in [audit-before](evidence/audit-before/README.md). Keep those files unchanged when retesting. Screenshot 08 confirms the student also ran all six static checks on Windows.
+
+## Acceptance coverage
+
+All nine criteria passed within the local scope. The two open defects concern additional keyboard and failure scenarios.
+
+| Criterion | Browser test IDs |
+|---|---|
+| AC-01 | T-18, T-49, T-79 |
+| AC-02 | T-25, T-28, T-55, T-58, T-85, T-88 |
+| AC-03 | T-19, T-50, T-80 |
+| AC-04 | T-20, T-51, T-81 |
+| AC-05 | T-21, T-52, T-82 |
+| AC-06 | T-22, T-23, T-24, T-53, T-54, T-83, T-84 |
+| AC-07 | T-26, T-29, T-47, T-56, T-59, T-77, T-86, T-89, T-107 |
+| AC-08 | T-31, T-61, T-91 |
+| AC-09 | T-32, T-33, T-34, T-35, T-36, T-37, T-38, T-39, T-40, T-62, T-63, T-64, T-65, T-66, T-67, T-68, T-69, T-70, T-92, T-93, T-94, T-95, T-96, T-97, T-98, T-99, T-100 |
+
+AC-07 includes 144 combinations of eight sections, three languages, two widths and three engines. AC-08 checks Russian after reload. AC-09 covers six invalid values, a blocked storage getter and separate read and write errors. Dictionary matching does not establish the quality of a translation.
 
 ## Defects and corrections
 
-The prototype server logged a 404 for /favicon.ico. Iteration 2 embeds an SVG icon. The AB icon is visible in screenshots 02–04. Verify network requests again on the hosted site.
+- The first prototype requested a missing favicon. The current page embeds an SVG. The AB icon is visible in screenshots 02–04.
+- D-01 remains open. Focus a desktop navigation link at 1440 px and resize to 375 px. Focus falls back to the body when the index closes. Move focus to the visible menu button if the focused link becomes hidden. Check the reverse transition as well.
+- D-02 remains open. Block content.js and reload. The English text remains readable but the language controls appear usable. Blocking app.js produced the same symptom in the supplementary extra.log files. Start with unavailable language controls and enable them only after successful setup. Verify navigation separately in both failure cases.
 
-## Security and recovery
+The selected fix must be tested before closure. Preserve the failing rows and append the regression results.
 
-The site has no accounts or submission forms. The script accepts only kk, ru and en from storage, handles access errors and writes translated text with textContent. Check the final repository and history for secrets before release. Verify HTTPS and mixed content after upload. Git history and the original prototype archive support source recovery. A final tagged release is still required.
+## Size, security and recovery
+
+The local static run measured 36,596 bytes. The archived test input used CRLF instead of LF on 938 lines, bringing the total to 37,534 bytes. Converting the four original files to CRLF reproduces every SHA-256 value in the engine manifests. Both totals meet the 1 MB limit.
+
+The portfolio has no forms or authentication. It accepts three stored language values and inserts translations as plain text. Git history and the first prototype archive support recovery. Review secrets and public screenshots before release. Check the public HTTPS URL, redirects, assets and navigation after deployment. The GitHub profile response only verifies the contact destination.
+
+## Remaining evidence
+
+Record the student translation review, both regression checks, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.
