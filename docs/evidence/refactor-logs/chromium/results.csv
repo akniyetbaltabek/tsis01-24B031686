@@ -1,0 +1,38 @@
+ref,test,expected,actual,result
+AC-01,intro plans English content,"Find Akniyet Baltabek, Information Systems, software engineer",Missing [],PASS
+AC-03,education subjects English content,"Find gymnasium, KBTU, graph, SQL, Java, VLAN",Missing [],PASS
+AC-04,projects English content,"Find Smart Campus, interval, TypeScript, Opto-market, filter, validation",Missing [],PASS
+AC-05,activities English content,"Find video games, musical instruments, cooking, observer, social work, crew",Missing [],PASS
+AC-06,privacy English content,"Find portfolio.lang, GitHub, hosting",Missing [],PASS
+AC-06,Contact destination,https://github.com/akniyetbaltabek,https://github.com/akniyetbaltabek,PASS
+AC-02,375 anchors,8 visible targets with focus,8,PASS
+AC-07,375 section and translations,"24 matching DOM, metadata, active links and visible headings",24,PASS
+NFR-01,375 overflow,No extra width including open index,375,PASS
+AC-02,1440 anchors,8 visible targets with focus,8,PASS
+AC-07,1440 section and translations,"24 matching DOM, metadata, active links and visible headings",24,PASS
+NFR-01,1440 overflow,No extra width including open index,1440,PASS
+AC-08,Reload,"Russian DOM, only ru preference and no page cookies","['ru', 1, '']",PASS
+AC-09,Invalid 'fr',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,Invalid 'RU',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,Invalid 'constructor',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,Invalid '__proto__',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,Invalid '<b>invalid</b>',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,Invalid '',en kk ru en,"['en', 'kk', 'ru', 'en']",PASS
+AC-09,getter failure,en kk en ru en with injected exception,"['en', 'kk', 'en', 'ru', 'en'] throws=4",PASS
+AC-09,read failure,en kk en ru en with injected exception,"['en', 'kk', 'en', 'ru', 'en'] throws=1",PASS
+AC-09,write failure,en kk en ru en with injected exception,"['en', 'kk', 'en', 'ru', 'en'] throws=3",PASS
+NFR-03,Skip link,Visible outline and main focus,"('rgb(148, 80, 25) solid 3px', 'main')",PASS
+NFR-03,"Tab, open, Escape","First link reached, menu closed, focus restored","('<a href=""#intro"" aria-current=""location""><span aria-hidden=""true"">01</span><span', 'menu')",PASS
+NFR-03,Keyboard Projects,Menu closes and Projects receives focus,projects,PASS
+NFR-03,Resize with focused desktop link,Focus stays on a visible control,menu,PASS
+Fallback,Scripts disabled,English and working direct navigation,http://127.0.0.1:39143/#projects,PASS
+D-01,Desktop round trip,Restore Projects link,"<a href=""#projects""><span aria-hidden=""true"">05</span><span data-i18n=""projects""",PASS
+D-01,Mobile Menu to desktop,Visible index link receives focus,"<a href=""#intro"" aria-current=""location""><span aria-hidden=""true"">01</span><span",PASS
+D-01,Unrelated focus,RU keeps focus,"<button autocomplete=""off"" data-testid=""lang-ru"" data-label=""ru"" aria-label=""Rus",PASS
+D-01,Open index expands,Subjects keeps focus,"<a href=""#subjects""><span aria-hidden=""true"">03</span><span data-i18n=""subjects""",PASS
+D-02,Initial HTML before enhancement,All three disabled,"[True, True, True]",PASS
+D-02,Fault content.js,"Disabled controls, English, working Projects anchor, no uncaught JS exception","{'disabled': [True, True, True], 'english': True, 'navigation': True, 'errors': []}",PASS
+D-02,Fault app.js,"Disabled controls, English, working Projects anchor, no uncaught JS exception","{'disabled': [True, True, True], 'english': True, 'navigation': True, 'errors': []}",PASS
+D-02,Fault partial,"Disabled controls, English, working Projects anchor, no uncaught JS exception","{'disabled': [True, True, True], 'english': True, 'navigation': True, 'errors': []}",PASS
+AC-07,Manual scroll to end,Privacy remains in view,"(155.578125, 98.828125)",PASS
+Security,Normal local loads,No uncaught errors or HTTP failures,[],PASS

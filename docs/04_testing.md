@@ -74,6 +74,20 @@ The local static run measured 36,596 bytes. The archived test input used CRLF in
 
 The portfolio has no forms or authentication. It accepts three stored language values and inserts translations as plain text. Git history and the first prototype archive support recovery. Review secrets and public screenshots before release. Check the public HTTPS URL, redirects, assets and navigation after deployment. The GitHub profile response only verifies the contact destination.
 
+## Refactoring verification
+
+Only app.js changed relative to 8f96b87. The four files now total 39,387 bytes. Both defect fixes remained effective in the recorded tests. T-115 through T-121 summarise this round. Each summary groups multiple checks, so the number of CSV rows differs from the browser assertion count.
+
+| Engine | Regression checks | Matching screenshot pairs |
+|---|---|---|
+| Chromium 158 | 41/41 | 9/9 |
+| Firefox 153 | 41/41 | 9/9 |
+| WebKit 26.5 | 41/41 | 9/9 |
+
+The [logs](evidence/refactor-logs/summary.csv) record assistant-run local tests. The screenshot hashes compare the two versions within each engine at 375 and 1440 pixels and with the mobile menu open. Reduced motion was enabled. These comparisons cannot establish animation timing or the quality of the translations. All six static checks also passed.
+
+See the [refactoring notes](evidence/REFACTORING.md) for the changes and repeat commands. Run them from the repository root with a separate checkout of 8f96b87 as the baseline.
+
 ## Remaining evidence
 
 Record the student translation review, regression checks after any further changes, a separate usability session with another person and live desktop and mobile results. Add the final release reference after testing.

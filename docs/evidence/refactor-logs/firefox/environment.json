@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-06T13:23:24.037788+00:00",
+  "engine": "firefox",
+  "version": "153.0",
+  "sha256": {
+    "index.html": "7260723fb170b4057ecb343695247672de28ae33f69c3e79c7db2f1dc7c237c3",
+    "styles.css": "01b5f695eabf2932991386e2477f079a3421ef901cf186389b3d767cfc044c4f",
+    "content.js": "0f9d7c6ffacf32464253983d7c160a8821ae2c87795a0c4c6932f2a4318c300e",
+    "app.js": "b8c89bb575ba98e533e9f4f3058dc806814e1de816250c9a730f9d9b8a11455f"
+  }
+}

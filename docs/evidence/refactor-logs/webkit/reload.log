@@ -1,0 +1,16 @@
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /content.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /content.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:42] "GET /content.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:43] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:43] "GET /app.js HTTP/1.1" 200 -
+app.js {'disabled': [True, True, True], 'english': True, 'navigation': True} PASS
+content.js {'disabled': [True, True, True], 'english': True, 'navigation': True} PASS

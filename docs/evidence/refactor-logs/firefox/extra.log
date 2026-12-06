@@ -1,0 +1,13 @@
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET /content.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 18:23:51] "GET /content.js HTTP/1.1" 200 -
+Space kk ['kk', 'kk', 'rgb(148, 80, 25) solid 3px', '#projects', 81.98333740234375]
+Space ru ['ru', 'ru', 'rgb(148, 80, 25) solid 3px', '#projects', 82.23333740234375]
+Space en ['en', 'en', 'rgb(148, 80, 25) solid 3px', '#projects', 82]
+Back to top http://127.0.0.1:33647/#intro
+Project shortcut http://127.0.0.1:33647/#projects
+Blocked app.js, RU enabled, resulting language, navigation visible False en True
