@@ -1,1 +1,33 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Introduce the student and show a career goal.,high,1
+US-01,US,FR-01,"As a recruiter, I want to understand the student’s direction.",high,1
+AC-01,AC,US-01,"Given the home page, When I read the introduction and plans, Then I can identify the student, major and intended career.",high,1
+FR-02,FR,,Provide direct navigation to all eight sections.,high,1
+US-02,US,FR-02,"As a visitor, I want to jump to any section.",high,1
+AC-02,AC,US-02,"Given the navigation, When I follow each link, Then the matching section heading is visible.",high,1
+FR-03,FR,,"Show the previous school, KBTU degree programme and selected subjects.",high,1
+US-03,US,FR-03,"As a lecturer, I want to see what the student has studied.",high,1
+AC-03,AC,US-03,"Given the education and subjects sections, When I read them, Then I see the school, university, major and a learning example for each listed subject.",high,1
+FR-04,FR,,Describe projects and the student’s contribution.,high,1
+US-04,US,FR-04,"As a recruiter, I want to judge practical skills.",high,1
+AC-04,AC,US-04,"Given the projects section, When I read two examples, Then each describes a problem and a specific contribution.",high,1
+FR-05,FR,,"Present hobbies, work and election observation.",high,1
+US-05,US,FR-05,"As a classmate, I want to learn about interests outside university.",high,1
+AC-05,AC,US-05,"Given the activities section, When I read it, Then I find three hobbies and the three reported roles.",high,1
+FR-06,FR,,Offer an HTTPS GitHub profile link and a privacy statement.,high,1
+US-06,US,FR-06,"As a visitor, I want to find a professional contact and understand data use.",high,1
+AC-06,AC,US-06,"Given the contact and privacy sections, When I follow the profile link and read the notice, Then the intended profile opens and the notice explains local storage and external links.",high,1
+FR-07,FR,,"Switch all content and metadata between Kazakh, Russian and English in place.",high,2
+US-07,US,FR-07,"As a multilingual reader, I want to change language without losing my place.",high,2
+AC-07,AC,US-07,"Given a selected section, When I choose KK, RU and EN in turn, Then the same section remains available and the text, controls, title, description and HTML language match each choice.",high,2
+FR-08,FR,,Remember a supported language locally and recover when storage is unavailable.,medium,2
+US-08,US,FR-08,"As a returning visitor, I want to reuse my preferred language.",medium,2
+AC-08,AC,US-08,"Given working storage, When I select Russian and reload, Then the page opens in Russian.",medium,2
+AC-09,AC,US-08,"Given blocked storage or an invalid saved value, When I open the site, Then a supported default loads and all language controls still work.",medium,2
+NFR-01,NFR,,"At 375 and 1440 CSS pixels, all sections fit without horizontal scrolling in each language.",high,2
+NFR-02,NFR,,A visitor can reach any section from the navigation in at most two actions.,high,2
+NFR-03,NFR,,All controls work by keyboard with visible focus. Normal text has at least 4.5 to 1 contrast. Images have appropriate alt attributes.,high,2
+NFR-04,NFR,,The site stores only a language preference locally. It has no tracking scripts or private identifiers in displayed content.,high,1
+NFR-05,NFR,,"Use HTTPS for the release and external links. Keep credentials out of every commit and accept only kk, ru or en as language values.",high,1
+NFR-06,NFR,,"Keep the combined uncompressed HTML, CSS, JavaScript and local assets below 1 MB for the first load.",medium,2
+NFR-07,NFR,,Keep translated strings in one identifiable content file and share layout and styles across languages.,medium,1
